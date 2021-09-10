@@ -67,7 +67,7 @@ Take USDC(ethereum) as example:
 1. Approve underlying token for router contract.
 2. Call `anySwapOutUnderlying(underlyingToken, to, amount, toChainID)` [Code and ABI](https://github.com/anyswap/anyswap-v1-core/blob/ca47039951db60dfe0b4abddb67f17a387e33a09/contracts/AnyswapV3Router.sol#L344)
 3. Sign the transaction and get txhash.
-4. Wait minutes to get token on dest chain, check txhash status on explorer: https://anyswap.net/explorer/tx?params=txhash
+4. Wait minutes to get token on dest chain, check txhash status on explorer: 0x5d914bbfac07b7ac2e47ab154cf9814ca9cd43ab3db8c79e3a1360b67401f6e1
 
 ## Fees and limit
 
