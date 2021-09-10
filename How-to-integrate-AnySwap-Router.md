@@ -69,9 +69,11 @@ Take USDC(ethereum) as example:
 3. Sign the transaction and get txhash.
 4. Wait minutes to get token on dest chain, check txhash status on explorer: https://anyswap.net/explorer/tx?params=0x5d914bbfac07b7ac2e47ab154cf9814ca9cd43ab3db8c79e3a1360b67401f6e1
 
+Notice: If call router contract `anySwapOutUnderlying` through contract, it need contact AnySwap team to whitelist your contract. Join [dev telegram group](https://t.me/Anyswapdev). 
+
 ## Fees and limit
 
-Token's destChains section has Fees and limit info.  Take care the `MinimumSwap`, if cross-chain amount less then `MinimumSwap`, this transaction won't arrive. Cross-chain amount larger then `BigValueThreshold` could take up to 12 hours.
+destChains section has fees and limit info.  Take care the `MinimumSwap`, if cross-chain amount less then `MinimumSwap`, this transaction won't arrive. Cross-chain amount larger then `BigValueThreshold` could take up to 12 hours.
 
 ```
             "destChains":{
