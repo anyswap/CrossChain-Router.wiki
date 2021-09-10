@@ -69,5 +69,33 @@ Take USDC(ethereum) as example:
 3. Sign the transaction and get txhash.
 4. Wait minutes to get token on dest chain, check txhash status on explorer: https://anyswap.net/explorer/tx?params=txhash
 
+## Fees and limit
 
+Token's destChains section has Fees and limit info.  Take care the `MinimumSwap`, if cross-chain amount less then `MinimumSwap`, this transaction won't arrive.
+
+```
+            "destChains":{
+                "56":{
+                    "address":"0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+                    "underlying":{
+                        "address":"0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+                        "name":"USDCoin",
+                        "symbol":"USDC",
+                        "decimals":18
+                    },
+                    "swapfeeon":1,
+                    "MaximumSwap":"5000000",
+                    "MinimumSwap":"12",
+                    "BigValueThreshold":"1000000",
+                    "SwapFeeRatePerMillion":0.1,
+                    "MaximumSwapFee":"0.9",
+                    "MinimumSwapFee":"0.9",
+                    "anyToken":{
+                        "address":"0x8965349fb649a33a30cbfda057d8ec2c48abe2a2",
+                        "name":"USDC",
+                        "symbol":"anyUSDC",
+                        "decimals":18
+                    }
+                }
+```
 
