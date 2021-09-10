@@ -62,14 +62,18 @@ Take USDC(ethereum) as example:
         }
 ```
 
+- anyToken contract: anyUSDC 0x7ea2be2df7ba6e54b1a9c70676f668455e329d29
+- Underlying token address: USDC 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48
+- Router contract: 0x6b7a87899490ece95443e979ca9485cbe7e71522
+
 ## Cross-chain steps
 
 1. Approve underlying token for router contract.
 2. Call `anySwapOutUnderlying(underlyingToken, to, amount, toChainID)` [Code and ABI](https://github.com/anyswap/anyswap-v1-core/blob/ca47039951db60dfe0b4abddb67f17a387e33a09/contracts/AnyswapV3Router.sol#L344)
 3. Sign the transaction and get txhash.
-4. Wait minutes to get token on dest chain, check txhash status on explorer: https://anyswap.net/explorer/tx?params=0x5d914bbfac07b7ac2e47ab154cf9814ca9cd43ab3db8c79e3a1360b67401f6e1
+4. Wait minutes to get token on dest chain, check txhash status on explorer: https://anyswap.net/explorer/tx?params=0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
 
-Notice: If call router contract `anySwapOutUnderlying` through contract, it need contact AnySwap team to whitelist your contract. Join [dev telegram group](https://t.me/Anyswapdev). 
+Notice: If call router contract `anySwapOutUnderlying` through contract, need contact AnySwap team to whitelist your contract. Join [dev telegram group](https://t.me/Anyswapdev). 
 
 ## Fees and limit
 
