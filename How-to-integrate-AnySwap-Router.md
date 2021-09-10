@@ -71,7 +71,7 @@ Take USDC(ethereum) as example:
 
 ## Fees and limit
 
-Token's destChains section has Fees and limit info.  Take care the `MinimumSwap`, if cross-chain amount less then `MinimumSwap`, this transaction won't arrive.
+Token's destChains section has Fees and limit info.  Take care the `MinimumSwap`, if cross-chain amount less then `MinimumSwap`, this transaction won't arrive. Cross-chain amount larger then `BigValueThreshold` could take up to 12 hours.
 
 ```
             "destChains":{
