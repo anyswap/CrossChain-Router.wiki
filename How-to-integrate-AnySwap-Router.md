@@ -1,0 +1,73 @@
+# How to integrate AnySwap Router
+
+## Architecture
+
+Multichain Router has three parts:
+
+- anyToken contract, it's wrapped token for native token, used for liquidity pool
+- Underlying token address, it's native token
+- Router contract, used for cross-chain swap
+
+## Chains supported
+
+| **No.** | **Mainnet** | **chainID** |
+| --- | --- | --- |
+| 1 | Ethereum | 1 |
+| 2 | BSC | 56 |
+| 3 | OkExchain | 66 |
+| 4 | Matic | 137 |
+| 5 | Fantom | 250 |
+| 6 | Avax | 43114 |
+
+## Tokens supported
+
+```
+        "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": USDC,
+        "0x99d8a9c45b2eca8864373a26d1459e3dff1e17f3": MIM,
+        "0x6b175474e89094c44da98b954eedeac495271d0f": DAI,
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": WETH,
+        "0xdac17f958d2ee523a2206206994597c13d831ec7": USDT,
+        "0xdb25f211ab05b1c97d595516f45794528a807ad8": EURS
+```
+
+## Router API
+
+Router tokens list api:
+
+https://bridgeapi.anyswap.exchange/v3/serverinfoV3?chainId=all&version=STABLEV3
+
+Take USDC(ethereum) as example:
+```
+ "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48":{
+            "address":"0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "anyToken":{
+                "address":"0x7ea2be2df7ba6e54b1a9c70676f668455e329d29",
+                "name":"USDC",
+                "symbol":"anyUSDC",
+                "decimals":6
+            },
+            "underlying":{
+                "address":"0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+                "name":"USDCoin",
+                "symbol":"USDC",
+                "decimals":6
+            },
+            "destChains":Object{...},
+            "price":1,
+            "logoUrl":"https://assets.coingecko.com/coins/images/6319/large/USD_Coin_icon.png",
+            "chainId":"1",
+            "tokenid":"anyUSDC",
+            "version":"STABLEV3",
+            "router":"0x6b7a87899490ece95443e979ca9485cbe7e71522"
+        }
+```
+
+## Cross-chain steps
+
+1. Approve underlying token for router contract.
+2. Call `anySwapOutUnderlying(underlyingToken, to, amount, toChainID)` [Code and ABI](https://github.com/anyswap/anyswap-v1-core/blob/ca47039951db60dfe0b4abddb67f17a387e33a09/contracts/AnyswapV3Router.sol#L344)
+3. Sign the transaction and get txhash.
+4. Wait minutes to get token on dest chain, check txhash status on explorer: https://anyswap.net/explorer/tx?params=txhash
+
+
+
