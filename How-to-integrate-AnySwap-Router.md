@@ -112,3 +112,11 @@ destChains section has fees and limit info.  Take care the `MinimumSwap`, if cro
                 }
 ```
 
+## Liquidity Pool Model
+
+Router front-end need to check the dest chain's underlying token liquidity. If the liquidity of the dest chain is insufficient, user will receive anyUSDC LP token, then user need to check the balance in the liquidity pool and redeem USDC from pool when has enough underlying liquidity.
+
+Take USDC as example, if user want to bridge USDC to Fantom, front-end need to check the underlying USDC balance on anyUSDC(Fantom) contract: https://ftmscan.com/address/0x95bf7e307bc1ab0ba38ae10fc27084bc36fcd605 
+
+### Mint/Burn Model
+Another case is anyToken contract don't have underlying token settings, use mint/burn model(Like [MIM](https://ftmscan.com/address/0x82f0b8b456c1a451378467398982d4834b6829c1)), then this type token don't need check dest chain's underlying token liquidity.
