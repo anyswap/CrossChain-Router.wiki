@@ -73,11 +73,11 @@ Take USDC(ethereum) as example:
 
 2. Call Router contract `anySwapOutUnderlying(anyToken, to, amount, toChainID)` 
 
-    [Code and ABI](https://github.com/anyswap/anyswap-v1-core/blob/ca47039951db60dfe0b4abddb67f17a387e33a09/contracts/AnyswapV3Router.sol#L344) 
+    [Code and ABI](https://github.com/anyswap/anyswap-v1-core/blob/d148916c94025b2ffcca49bb69be61eee88baed3/contracts/AnyswapV5Router.sol#L344) 
 
      Example: https://etherscan.io/tx/0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
 
-3. Sign the transaction and get txhash.
+3. Sign the `anySwapOutUnderlying` transaction and get txhash.
 
 4. Wait minutes to get token on dest chain, check txhash status on explorer: https://anyswap.net/explorer/tx?params=0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
 
