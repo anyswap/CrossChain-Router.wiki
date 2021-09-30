@@ -4,7 +4,7 @@
 
 Multichain Router has three parts:
 
-- anyToken contract, it's wrapped token for native token, used for liquidity pool
+- anyToken contract, it's wrapped LP token for native token, used for liquidity pool
 - Underlying token address, it's native token
 - Router contract, used for cross-chain swap
 
