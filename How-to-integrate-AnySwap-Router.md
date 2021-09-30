@@ -18,6 +18,7 @@ Multichain Router has three parts:
 | 4 | Matic | 137 |
 | 5 | Fantom | 250 |
 | 6 | Avax | 43114 |
+| 7 | Arbitrum | 42161 |
 
 ## Tokens supported
 
@@ -70,7 +71,7 @@ Take USDC(ethereum) as example:
 
 1. Approve underlying token for router contract at first time.
 
-2. Call Router contract `anySwapOutUnderlying(underlyingToken, to, amount, toChainID)` 
+2. Call Router contract `anySwapOutUnderlying(anyToken, to, amount, toChainID)` 
 
     [Code and ABI](https://github.com/anyswap/anyswap-v1-core/blob/ca47039951db60dfe0b4abddb67f17a387e33a09/contracts/AnyswapV3Router.sol#L344) 
 
