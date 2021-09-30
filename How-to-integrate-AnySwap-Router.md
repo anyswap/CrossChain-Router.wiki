@@ -119,5 +119,5 @@ Router front-end need to check the dest chain's underlying token liquidity. If t
 
 Take USDC as example, if user want to bridge USDC to Fantom, front-end need to check the underlying USDC balance on anyUSDC(Fantom) contract: https://ftmscan.com/address/0x95bf7e307bc1ab0ba38ae10fc27084bc36fcd605 
 
-### Mint/Burn Model
+## Mint/Burn Model
 Another case is anyToken contract don't have underlying token settings, use mint/burn model(Like [MIM](https://ftmscan.com/address/0x82f0b8b456c1a451378467398982d4834b6829c1)), then this type token don't need check dest chain's underlying token liquidity.
