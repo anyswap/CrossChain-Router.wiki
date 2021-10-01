@@ -31,9 +31,9 @@ Multichain Router has three parts:
         "0xdb25f211ab05b1c97d595516f45794528a807ad8": EURS
 ```
 
-## Router API
+## Router API Endpoint
 
-Router tokens list api:
+Router tokens api endpoint:
 
 https://bridgeapi.anyswap.exchange/v3/serverinfoV3?chainId=all&version=STABLEV3
 
