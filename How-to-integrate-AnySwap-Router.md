@@ -79,7 +79,16 @@ Take USDC(ethereum) as example:
 
 3. Sign the `anySwapOutUnderlying` transaction and get txhash.
 
-4. Get transaction status from API(update every 60s)  https://bridgeapi.anyswap.exchange/v2/history/details?params=844e69f3fd34d294e0c7511d633f63eb533b9c9c5d6340cfd05c82d52d26c55d
+4. Get transaction status from API(update every 60s)  https://bridgeapi.anyswap.exchange/v2/history/details?params=0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
+
+    | Code | Status |
+    | :----- | :------ |
+    | 3 | ExceedLimit(LessThenMinAmount) |
+    | 8 | Confirming |
+    | 9 | Swapping |
+    | 10 | Success |
+    | 12 | BigAmount(Wait24hours) |
+    | 14 | Failure |
 
 5. Wait minutes to get token on dest chain, check txhash status on explorer: https://anyswap.net/explorer/tx?params=0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
 
