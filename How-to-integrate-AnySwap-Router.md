@@ -79,7 +79,9 @@ Take USDC(ethereum) as example:
 
 3. Sign the `anySwapOutUnderlying` transaction and get txhash.
 
-4. Wait minutes to get token on dest chain, check txhash status on explorer: https://anyswap.net/explorer/tx?params=0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
+4. Get transaction status from API(update every 60s)  https://bridgeapi.anyswap.exchange/v2/history/details?params=844e69f3fd34d294e0c7511d633f63eb533b9c9c5d6340cfd05c82d52d26c55d
+
+5. Wait minutes to get token on dest chain, check txhash status on explorer: https://anyswap.net/explorer/tx?params=0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
 
 Notice: If call router contract `anySwapOutUnderlying` through contract, need contact AnySwap team to whitelist your contract. Join [dev telegram group](https://t.me/Anyswapdev). 
 
