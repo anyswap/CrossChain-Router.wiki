@@ -35,7 +35,13 @@ Multichain Router has three parts:
 
 Router tokens api endpoint:
 
+https://bridgeapi.anyswap.exchange/v3/serverinfoV3?chainId=all&version=all
+
+
+For stable coins: 
+
 https://bridgeapi.anyswap.exchange/v3/serverinfoV3?chainId=all&version=STABLEV3
+
 
 Take USDC(ethereum) as example:
 ```
