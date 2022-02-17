@@ -77,15 +77,17 @@ Take USDC(ethereum) as example:
 
 1. Approve underlying token for router contract at first time.
 
-2. Call Router contract `anySwapOutUnderlying(anyToken, to, amount, toChainID)` 
+2. Call Router contract function: `anySwapOutUnderlying(anyToken, to, amount, toChainID)` 
 
-    [Code and ABI](https://github.com/anyswap/anyswap-v1-core/blob/d148916c94025b2ffcca49bb69be61eee88baed3/contracts/AnyswapV5Router.sol#L344) 
+    [Router Contract Code](https://github.com/anyswap/anyswap-v1-core/blob/d148916c94025b2ffcca49bb69be61eee88baed3/contracts/AnyswapV5Router.sol#L344) 
+
+    [Router Contract ABI](https://api.etherscan.io/api?module=contract&action=getabi&address=0x6b7a87899490ece95443e979ca9485cbe7e71522)
 
      Example: https://etherscan.io/tx/0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
 
 3. Sign the `anySwapOutUnderlying` transaction and get txhash.
 
-4. Get transaction status from API(update every 60s)  https://bridgeapi.anyswap.exchange/v2/history/details?params=0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
+4. Get transaction status from API(update every 5s)  https://bridgeapi.anyswap.exchange/v2/history/details?params=0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
 
     | Code | Status |
     | :----- | :------ |
