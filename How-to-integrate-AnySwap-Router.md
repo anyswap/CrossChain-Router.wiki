@@ -79,7 +79,7 @@ Take USDC(ethereum) as example:
 
 2. Call Router contract function: `anySwapOutUnderlying(anyToken, to, amount, toChainID)` 
 
-    [Router Contract Code](https://github.com/anyswap/anyswap-v1-core/blob/d148916c94025b2ffcca49bb69be61eee88baed3/contracts/AnyswapV5Router.sol#L344) 
+    [Router Contract Code](https://github.com/anyswap/anyswap-v1-core/blob/d5f40f9a29212f597149f3cee9f8d9df1b108a22/contracts/AnyswapV6Router.sol#L310) 
 
     [Router Contract ABI](https://api.etherscan.io/api?module=contract&action=getabi&address=0x6b7a87899490ece95443e979ca9485cbe7e71522)
 
