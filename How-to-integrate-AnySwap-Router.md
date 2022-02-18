@@ -45,28 +45,29 @@ https://bridgeapi.anyswap.exchange/v3/serverinfoV3?chainId=all&version=STABLEV3
 
 Take USDC(ethereum) as example:
 ```
- "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48":{
-            "address":"0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-            "anyToken":{
-                "address":"0x7ea2be2df7ba6e54b1a9c70676f668455e329d29",
-                "name":"USDC",
-                "symbol":"anyUSDC",
-                "decimals":6
-            },
-            "underlying":{
-                "address":"0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-                "name":"USDCoin",
-                "symbol":"USDC",
-                "decimals":6
-            },
-            "destChains":Object{...},
-            "price":1,
-            "logoUrl":"https://assets.coingecko.com/coins/images/6319/large/USD_Coin_icon.png",
-            "chainId":"1",
-            "tokenid":"anyUSDC",
-            "version":"STABLEV3",
-            "router":"0x6b7a87899490ece95443e979ca9485cbe7e71522"
-        }
+    "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": {
+    "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "anyToken": {
+    "address": "0x7ea2be2df7ba6e54b1a9c70676f668455e329d29",
+    "name": "USDC",
+    "symbol": "anyUSDC",
+    "decimals": 6
+    },
+    "underlying": {
+    "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "name": "USDCoin",
+    "symbol": "USDC",
+    "decimals": 6
+    },
+    "destChains": {},
+    "price": 1.001,
+    "logoUrl": "https://assets.coingecko.com/coins/images/6319/large/USD_Coin_icon.png",
+    "chainId": "1",
+    "tokenid": "anyUSDC",
+    "version": "STABLEV3",
+    "router": "0x6b7a87899490ece95443e979ca9485cbe7e71522",
+    "routerABI": "anySwapOutUnderlying(anytoken,toAddress,amount,toChainID)"
+}
 ```
 
 - anyToken contract: anyUSDC 0x7ea2be2df7ba6e54b1a9c70676f668455e329d29
@@ -77,13 +78,13 @@ Take USDC(ethereum) as example:
 
 1. Approve underlying token for router contract at first time.
 
-2. Call Router contract function: `anySwapOutUnderlying(anyToken, to, amount, toChainID)` 
+2. Get the `routerABI` function name from bridge API, and call Router contract: `anySwapOutUnderlying(anyToken, toAddress, amount, toChainID)` 
+
+    Router Contract ABI JSON File: https://bridgeapi.anyswap.exchange/routerabi
 
     [Router Contract Code](https://github.com/anyswap/anyswap-v1-core/blob/d5f40f9a29212f597149f3cee9f8d9df1b108a22/contracts/AnyswapV6Router.sol#L310) 
 
-    [Router Contract ABI](https://api.etherscan.io/api?module=contract&action=getabi&address=0x6b7a87899490ece95443e979ca9485cbe7e71522)
-
-     Example: https://etherscan.io/tx/0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
+     Example transaction: https://etherscan.io/tx/0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
 
 3. Sign the `anySwapOutUnderlying` transaction and get txhash.
 
