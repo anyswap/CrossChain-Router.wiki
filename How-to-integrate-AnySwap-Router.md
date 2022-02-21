@@ -80,7 +80,7 @@ Take USDC(ethereum) as example:
 
 2. Get the `routerABI` function name from bridge API, and call Router contract: `anySwapOutUnderlying(anyToken, toAddress, amount, toChainID)`. 
 
-If the bridged token don't have underlying token, please confirm the item of `routerABI` and use `anySwapOut(anyToken, toAddress, amount, toChainID)`. 
+   If the bridged token don't have underlying token, please confirm the item of `routerABI` and use `anySwapOut(anyToken, toAddress, amount, toChainID)`. 
 
     Router Contract ABI JSON File: https://bridgeapi.anyswap.exchange/routerabi
 
