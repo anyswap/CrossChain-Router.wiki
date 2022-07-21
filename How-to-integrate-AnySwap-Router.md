@@ -86,11 +86,11 @@ Take USDC(ethereum) as example:
 
     [Router Contract Code](https://github.com/anyswap/anyswap-v1-core/blob/d5f40f9a29212f597149f3cee9f8d9df1b108a22/contracts/AnyswapV6Router.sol#L310) 
 
-     Example transaction: https://etherscan.io/tx/0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
+     Example transaction: https://etherscan.io/tx/0x8318755719c85110c3c95b635392a380b11c9dd58ae3cedcbc9c5607e3f40df3
 
 3. Sign the `anySwapOutUnderlying` transaction and get txhash.
 
-4. Get transaction status from API(update every 5s)  https://bridgeapi.anyswap.exchange/v2/history/details?params=0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
+4. Get transaction status from API(update every 5s)  https://bridgeapi.anyswap.exchange/v2/history/details?params=0x8318755719c85110c3c95b635392a380b11c9dd58ae3cedcbc9c5607e3f40df3
 
     | Code | Status |
     | :----- | :------ |
