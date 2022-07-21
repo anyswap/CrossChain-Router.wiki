@@ -101,7 +101,7 @@ Take USDC(ethereum) as example:
     | 12 | BigAmount(Wait24hours) |
     | 14 | Failure |
 
-5. Wait minutes to get token on dest chain, check txhash status on explorer: https://anyswap.net/explorer/tx?params=0xed2dbff838c4254f718fe9789587376b42958ff354a5866e51f81d976b26caea
+5. Wait minutes to get token on dest chain, check txhash status on explorer: https://anyswap.net/explorer/tx?params=0x8318755719c85110c3c95b635392a380b11c9dd58ae3cedcbc9c5607e3f40df3
 
 Notice: If call router contract `anySwapOutUnderlying` through contract, need contact AnySwap team to whitelist your contract. Join [dev telegram group](https://t.me/Anyswapdev). 
 
