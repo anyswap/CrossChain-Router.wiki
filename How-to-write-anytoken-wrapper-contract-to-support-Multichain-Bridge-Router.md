@@ -49,13 +49,16 @@ But For the frontend interaction, we must distinguish the following three things
 
     - no need to approve
     - need approve to the router contract
-    - need approve to the anytoken contract
+    - need approve to the anytoken/wrapper contract
 
 3. should we provide liquidity methods (deposit/withdraw)
 
 ------
 
 To distinguish these, we have the following two processing logics.
+
+if anytoken/wrapper contract has accessable `underlying` method,
+then use the `underlying logic`
 
 ### 1. use underlying logic
 
@@ -71,12 +74,12 @@ function underlyingIsMinted() external view returns (bool);
 
 - if `underlying` is `non-zero` address and `underlyingIsMinted` is `true`, then
     1. call `anySwapOut`
-    2. need approve to the `router contract`
+    2. need approve to the `anytoken contract`
     3. no need to provide liquidity
 
 - if `underlying` is `non-zero` address and `underlyingIsMinted` is `false`, then
     1. call `anySwapOutNative` if the underlying is the `wNative` address, otherwise call `anySwapOutUnderlying`
-    2. need approve to the `anytoken contract`
+    2. need approve to the `router contract`
     3. `need provide liquidity`
 
 ### 2. use wrapper logic
