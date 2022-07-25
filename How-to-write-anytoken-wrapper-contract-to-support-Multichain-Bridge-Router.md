@@ -82,6 +82,12 @@ function underlyingIsMinted() external view returns (bool);
     2. need approve to the `router contract`
     3. `need provide liquidity`
 
+Examples:
+
+[AnyswapV6ERC20.sol](https://github.com/anyswap/anyswap-v1-core/blob/master/contracts/AnyswapV6ERC20.sol)
+
+[AnyswapV6ERC20-comint.sol](https://github.com/anyswap/anyswap-v1-core/blob/master/contracts/AnyswapV6ERC20-comint.sol)
+
 ### 2. use wrapper logic
 
 ```solidity
@@ -111,3 +117,8 @@ the following is the knowable `TokenType` enumerables (value start from 0):
     1. use `token` transfer and transferFrom
     2. need approve to the `wrapper contract`
     3. `need provide liquidity`
+
+Examples:
+
+[MintBurnWrapper.sol](https://github.com/anyswap/multichain-smart-contracts/blob/main/contracts/wrapper/MintBurnWrapper.sol)
+[AnyswapV6ERC20-Ontology.sol](https://github.com/anyswap/anyswap-v1-core/blob/master/contracts/AnyswapV6ERC20-Ontology.sol)
