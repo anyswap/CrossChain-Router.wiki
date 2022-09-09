@@ -116,7 +116,11 @@ the following is the knowable `TokenType` enumerables (value start from 0):
 - TransferDeposit (4)
     1. use `token` transfer and transferFrom
     2. need approve to the `wrapper contract`
-    3. `need provide liquidity`
+    3. `need to provide liquidity` (block when lack of liquidity)
+- TransferDeposit2 (5)
+    1. use `token` transfer and transferFrom
+    2. need approve to the `wrapper contract`
+    3. `no need to provide liquidity` (when lack of liquidity, don't block and borrow or swap from other party)
 
 Examples:
 
