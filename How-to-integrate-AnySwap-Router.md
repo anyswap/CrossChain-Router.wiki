@@ -20,6 +20,8 @@ Multichain Router has three parts:
 | 6 | Avax | 43114 |
 | 7 | Arbitrum | 42161 |
 
+Get all chains list from the endpoint: [https://bridgeapi.anyswap.exchange/data/bridgeChainInfo](https://bridgeapi.anyswap.exchange/data/bridgeChainInfo)
+
 ## Tokens supported
 
 ```
