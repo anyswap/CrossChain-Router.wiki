@@ -20,7 +20,11 @@ Multichain Router has three parts:
 | 6 | Avax | 43114 |
 | 7 | Arbitrum | 42161 |
 
-Get all chains list from the endpoint: [https://bridgeapi.anyswap.exchange/data/bridgeChainInfo](https://bridgeapi.anyswap.exchange/data/bridgeChainInfo)
+Get all chains list from the endpoint: 
+
+[https://bridgeapi.multichain.org/data/bridgeChainInfo](https://bridgeapi.multichain.org/data/bridgeChainInfo)  (latest) 
+
+[https://bridgeapi.anyswap.exchange/data/bridgeChainInfo](https://bridgeapi.anyswap.exchange/data/bridgeChainInfo)
 
 ## Tokens supported
 
@@ -37,11 +41,13 @@ Get all chains list from the endpoint: [https://bridgeapi.anyswap.exchange/data/
 
 Router tokens api endpoint:
 
+V4(latest): https://bridgeapi.multichain.org/v4/tokenlistv4/1
 
-V4(latest): https://bridgeapi.anyswap.exchange/v4/tokenlistv4/1
+
+V4: https://bridgeapi.anyswap.exchange/v4/tokenlistv4/1
  
 
-V3 https://bridgeapi.anyswap.exchange/v3/serverinfoV3?chainId=all&version=all
+V3: https://bridgeapi.anyswap.exchange/v3/serverinfoV3?chainId=all&version=all
 
 
 For stable coins: 
@@ -96,7 +102,12 @@ Take USDC(ethereum) as example:
 
 3. Sign the `anySwapOutUnderlying` transaction and get txhash.
 
-4. Get transaction status from API(update every 5s)  https://bridgeapi.anyswap.exchange/v2/history/details?params=0x8318755719c85110c3c95b635392a380b11c9dd58ae3cedcbc9c5607e3f40df3
+4. Get transaction status from API(update every 5s)  
+
+   https://scanapi.multichain.org/v3/tx/0x8318755719c85110c3c95b635392a380b11c9dd58ae3cedcbc9c5607e3f40df3 (latest API)
+
+   https://bridgeapi.anyswap.exchange/v2/history/details?params=0x8318755719c85110c3c95b635392a380b11c9dd58ae3cedcbc9c5607e3f40df3
+
 
     | Code | Status |
     | :----- | :------ |
@@ -108,9 +119,13 @@ Take USDC(ethereum) as example:
     | 12 | BigAmount(Wait24hours) |
     | 14 | Failure |
 
-5. Wait minutes to get token on dest chain, check txhash status on explorer: https://anyswap.net/explorer/tx?params=0x8318755719c85110c3c95b635392a380b11c9dd58ae3cedcbc9c5607e3f40df3
+5. Wait minutes to get token on dest chain, check txhash status on explorer: 
 
-Notice: If call router contract `anySwapOutUnderlying` through contract, need contact AnySwap team to whitelist your contract. Join [dev telegram group](https://t.me/Anyswapdev). 
+https://scan.multichain.org/#/tx?params=0x8318755719c85110c3c95b635392a380b11c9dd58ae3cedcbc9c5607e3f40df3 (latest explorer)
+
+https://anyswap.net/explorer/tx?params=0x8318755719c85110c3c95b635392a380b11c9dd58ae3cedcbc9c5607e3f40df3
+
+Notice: If call router's `anySwapOutUnderlying` through your own contract, please contact Multichain team to whitelist your contract. Join [dev telegram group](https://t.me/Anyswapdev). 
 
 ## Fees and limit
 
