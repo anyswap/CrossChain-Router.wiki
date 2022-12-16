@@ -100,6 +100,7 @@ Take USDC(ethereum) as example:
 
     | Code | Status |
     | :----- | :------ |
+    | 0 | Pending |
     | 3 | ExceedLimit(LessThenMinAmount) |
     | 8 | Confirming |
     | 9 | Swapping |
