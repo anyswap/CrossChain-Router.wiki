@@ -131,6 +131,7 @@ Notice: If call router's `anySwapOutUnderlying` through your own contract, pleas
 
 destChains section has fees and limit info.  Take care the `MinimumSwap`, if cross-chain amount less then `MinimumSwap`, this transaction won't arrive. Cross-chain amount larger then `BigValueThreshold` could take up to 12 hours.
 
+
 ```
             "destChains":{
                 "56":{
@@ -156,6 +157,19 @@ destChains section has fees and limit info.  Take care the `MinimumSwap`, if cro
                     }
                 }
 ```
+
+Bridge fee explained:
+
+    bridge fee = bridgeAmount * `SwapFeeRatePerMillion` (0.1%) 
+
+    If  fee < `MinimumSwapFee` then  fee = `MinimumSwapFee`
+
+    else if  fee > `MaximumSwapFee` then fee = `MaximumSwapFee`
+
+Take 10,000 USDC as example:
+
+    fee = 10,000 * 0.1% = 10 USDC, but fee > 0.9 then the fee = 0.9
+
 
 ## Liquidity Pool Model
 
